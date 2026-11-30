@@ -32,7 +32,7 @@ Projeto do time **Habeas Code** para o [Hack Brasil 2026](https://hackbrasil.com
 
 Sorocaba (SP) alaga todo verão, e quase sempre nos mesmos lugares. Os relatórios da Defesa Civil de 2022 e 2023 registram **mais de 250 ocorrências de alagamento e inundação em 89 ruas**. A **Av. Dom Aguirre** aparece 23 vezes; a **Av. XV de Agosto** está em 10 dos 15 relatórios. Em 20/01/2024, a água arrastou um carro na Av. Juvenal de Campos ([Metrópoles](https://www.metropoles.com/sao-paulo/mulher-fica-presa-em-carro-e-morre-afogada-durante-chuva-em-sorocaba)). E continua: em **2026**, a XV de Agosto foi interditada por alagamento em setembro e em outubro, e a Dom Aguirre em outubro ([lista de notícias](docs/dados/noticias.csv)).
 
-A cidade já discute soluções baseadas na natureza (a "cidade-esponja"): jardins de chuva, piso permeável, telhados verdes, parques que podem alagar. Há até um projeto de lei sobre isso na Câmara, apresentado em 19/11/2024 ([D2](docs/decisoes.md#d2-recomendar-soluções-verdes-não-só-mostrar-risco)). Mas falta responder uma pergunta prática: **em qual terreno vale a pena estudar qual solução primeiro?**
+A cidade já discute soluções baseadas na natureza (a "cidade-esponja"): jardins de chuva, piso permeável, telhados verdes, parques que podem alagar. Um projeto de lei de cidade-esponja chegou à Câmara em 2024 e foi arquivado, mas a [Lei nº 13.617/2026](https://sorocaba.camarasempapel.com.br/Arquivo/Documents/2026/10/28/DOC/20261028093052369_a88f1256.pdf) criou uma política de águas pluviais que prevê estudos para achar as áreas prioritárias. Mas falta responder uma pergunta prática: **em qual terreno vale a pena estudar qual solução primeiro?**
 
 Sorocaba já tem mapa de suscetibilidade a inundação (IPT e Serviço Geológico do Brasil, 2015). Ele mostra **onde** é perigoso, mas não diz **o que fazer** em cada lugar. É essa lacuna que o CityShield ocupa.
 
@@ -99,6 +99,10 @@ As 35 áreas verdes (parques + jardins) somam 53,6 ha; é esse recorte que a pla
 - **Também pode usar:** universidades, ONGs ambientais e imprensa.
 
 Detalhes em [D13](docs/decisoes.md#d13-público-quem-decide-onde-investir-contra-enchentes).
+
+### E a lei da cidade-esponja?
+
+O projeto de lei da Cidade-Esponja (PL 280/2024) foi [arquivado a pedido do autor](https://sorocaba.camarasempapel.com.br/spl/processo.aspx?id=298210) em 10/12/2024. Mas a [Lei nº 13.617/2026](https://sorocaba.camarasempapel.com.br/Arquivo/Documents/2026/10/28/DOC/20261028093052369_a88f1256.pdf), em vigor desde 20/10/2026, criou a Política Municipal de Aproveitamento e Armazenamento de Águas Pluviais em Espaços Públicos. Ela prevê "estudos técnicos para identificação de áreas prioritárias" (art. 5º, II) e cita jardins de chuva, pavimentos permeáveis e bacias de amortecimento (art. 4º). O CityShield faz esse primeiro passo: mostra onde a água se acumula e que solução estudar em cada lugar. Detalhes na [pergunta 14](docs/perguntas-da-banca.md#14-o-que-o-cityshield-tem-a-ver-com-a-cidade-esponja-na-câmara).
 
 ## Como funciona
 

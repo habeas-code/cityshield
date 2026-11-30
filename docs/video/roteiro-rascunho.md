@@ -45,7 +45,7 @@ Os nomes em cada bloco são sugestão; troquem à vontade. O bloco 6 fica com o 
 - O carro: **não falar idade nem número de vítimas** (os jornais divergem).
 - Registros são **por rua**, não endereço exato.
 - Interdições de 2026 (Band): XV de Agosto em **22/09** e **16/10**; Dom Aguirre em **16/10** (52 mm em 24 h, Defesa Civil). Falar "interditadas pela água", sem exagerar o tamanho.
-- O projeto de lei foi **apresentado**, não aprovado.
+- O projeto de lei foi **apresentado**, não aprovado. Atualização de 29/11/2026: o PL 280/2024 foi **arquivado** a pedido do autor em 10/12/2024; hoje vale a Lei 13.617/2026 (águas pluviais em espaços públicos). Não falar mais em "projeto de lei na Câmara"; ver `docs/perguntas-da-banca.md`, pergunta 14.
 - Carta de suscetibilidade: IPT e Serviço Geológico do Brasil, **2015** (fonte em `docs/validacao.md`, seção "Comparação com a carta oficial").
 - Números do bloco 2: relatórios da Defesa Civil 2022–2023 (`docs/validacao.md` e `docs/dados/ruas.geojson`). Os do bloco 4: `docs/validacao.md` (primeiro teste).
 - Chuva de 16/10/2026: 52 mm das 7h de 15/10 às 7h de 16/10, medidos pela Defesa Civil ([Band](https://www.band.com.br/nacional/sp/chuva-interdicoes-sorocaba)); a notícia está em `docs/dados/noticias.csv`.

@@ -136,10 +136,28 @@ A parte cara de um projeto assim é juntar e limpar os registros. É também o q
 | Defesa Civil | depois de uma chuva forte | manda a planilha nova; o pipeline roda com um comando e mostra se os chamados caíram nas áreas marcadas, como no [terceiro teste](validacao.md#terceiro-teste-registros-oficiais-de-2021-a-2026) |
 | Meio Ambiente e Obras | ao montar o orçamento do ano | escolhe na fila "Por onde começar" quais áreas estudar primeiro; a ficha diz o porquê e os próximos passos (visita, sondagem do solo e do lençol, projeto) |
 | Meio Ambiente e Obras | ao comparar opções | usa a Simulação para ver quanta água cada tipo de solução segura, com a chuva da equação do SAAE |
-| Câmara de Vereadores | se o PL Cidade-Esponja (2024) avançar | tem uma lista pública de por onde começar, com fonte em cada número |
+| Câmara de Vereadores | ao acompanhar a Lei 13.617/2026 | tem uma lista pública das áreas prioritárias que a lei manda estudar, com fonte em cada número ([pergunta 14](#14-o-que-o-cityshield-tem-a-ver-com-a-cidade-esponja-na-câmara)) |
 
 **Exemplo:** o Parque das Águas do Abaeté é o 1º da fila (nota 95). A ficha mostra 14,9 ha no risco alto, os registros da Defesa Civil nas ruas em volta e quanto ele pode guardar como parque inundável. O próximo passo indicado não é a obra: é confirmar quem administra a área e fazer o estudo de viabilidade.
 
 A revisão do [Plano Diretor de Macrodrenagem](https://www.saaesorocaba.com.br/wp-content/uploads/2025/12/volume-vi-relatorio-sintese-3.pdf) (SAAE, 2025) pede justamente georreferenciar as ocorrências da Defesa Civil e integrá-las à drenagem. É o que o pipeline faz com a planilha deles.
 
 **Limite:** a plataforma não substitui o projeto de engenharia nem a visita de campo. E ainda não foi usada dentro da prefeitura: os registros vieram pela Lei de Acesso à Informação, e o teste com quem decide é o próximo passo.
+
+## 14. O que o CityShield tem a ver com a cidade-esponja na Câmara?
+
+**Resposta curta:** o projeto de lei da Cidade-Esponja foi **arquivado**, mas em 2026 a cidade ganhou uma **lei de águas pluviais** que pede exatamente o que o CityShield faz: estudos para achar as **áreas prioritárias**.
+
+**1. O PL Cidade-Esponja (PL 280/2024) foi arquivado.** Apresentado pelo vereador Pr. Luis Santos em 22/11/2024, ele dava "prioridade para áreas urbanas de risco de alagamentos" (art. 5º). O parecer jurídico da Câmara (nº 481/2024) apontou vício de iniciativa nos arts. 4º, 6º e 7º e lembrou que já existe lei sobre o tema (Lei nº 9.952/2012, sobre detenção de água da chuva nos lotes). Em 10/12/2024 o projeto foi arquivado a pedido do autor ([tramitação](https://sorocaba.camarasempapel.com.br/spl/processo.aspx?id=298210), [parecer](https://sorocaba.camarasempapel.com.br/Arquivo/Documents/PLO/PLO2802024/447687-202411261408033461567UL9J2%282186%29.pdf)).
+
+**2. A Lei nº 13.617/2026 está em vigor.** De autoria do vereador Ítalo Moreira (PL 159/2026), ela "institui a Política Municipal de Aproveitamento e Armazenamento de Águas Pluviais em Espaços Públicos" e foi publicada no Jornal do Município nº 4.060, em 20/10/2026 ([texto publicado](https://sorocaba.camarasempapel.com.br/Arquivo/Documents/2026/10/28/DOC/20261028093052369_a88f1256.pdf), [tramitação](https://sorocaba.camarasempapel.com.br/spl/processo.aspx?id=324622)).
+
+| A Lei 13.617/2026 diz | O que o CityShield já tem |
+|---|---|
+| Art. 5º, II: o Executivo poderá "promover estudos técnicos para identificação de áreas prioritárias" | a fila "Por onde começar", com o risco pelo relevo testado com os registros da Defesa Civil ([validação](validacao.md)) |
+| Art. 3º, IV: usar espaços públicos, "especialmente praças, parques e áreas institucionais" | as áreas candidatas do piloto são parques, praças, estacionamentos e telhados do OpenStreetMap |
+| Art. 4º: "jardins de chuva e áreas de infiltração", "pavimentos permeáveis", "bacias de amortecimento de cheias" | jardim de chuva, piso permeável e parque inundável, com quanto cada um segura ([regras](recomendacoes.md)) |
+| Art. 3º, V: "estudos técnicos prévios para avaliação de viabilidade" | as áreas são **candidatas a estudo**, não obras: o CityShield ajuda a escolher qual estudar primeiro |
+| Art. 5º, III: "firmar parcerias com instituições públicas e privadas" | código e dados abertos, que a prefeitura pode usar e conferir |
+
+**Limite:** a lei não cita o CityShield e não obriga a prefeitura a nada (o art. 5º diz "poderá"). O que dizemos é só que o mapa ajuda no estudo de áreas prioritárias que a lei prevê.
