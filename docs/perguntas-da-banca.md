@@ -65,7 +65,7 @@ O teste **maior** é o quarto: 1.261 chamados oficiais de 2024 a 2026 da **cidad
 
 ## 5. Por que o piloto é o núcleo Norte e não o Centro?
 
-Nos relatórios de 2022–2023, o núcleo Norte (Parque das Águas, Jd. Maria do Carmo, Abaeté) tem **41 registros** num raio de 800 m, contra 27 no Centro, e tem **área livre** para as soluções (parques, praças, estacionamentos). O corredor Dom Aguirre/Centro tem registros mais espalhados e pouco espaço livre. Ele é a **segunda etapa**. [Decisão D3](decisoes.md#d3-área-piloto-núcleo-norte-raio-de-800-m)
+Nos relatórios de 2022–2023, o núcleo Norte (Parque das Águas, Jd. Maria do Carmo, Abaeté) tem **48 registros** (41 deles de alagamento) em 15 ruas num raio de 800 m, contra 27 no Centro, e tem **área livre** para as soluções (parques, praças, estacionamentos). O corredor Dom Aguirre/Centro tem registros mais espalhados e pouco espaço livre. Ele é a **segunda etapa**. [Decisão D3](decisoes.md#d3-área-piloto-núcleo-norte-raio-de-800-m)
 
 ## 6. Vocês publicam dados de moradores?
 
