@@ -100,9 +100,9 @@ As 35 áreas verdes (parques + jardins) somam 53,6 ha; é esse recorte que a pla
 
 Detalhes em [D13](docs/decisoes.md#d13-público-quem-decide-onde-investir-contra-enchentes).
 
-### E o PL Cidade-Esponja?
+### E a lei da cidade-esponja?
 
-O [projeto de lei da Cidade-Esponja](https://sorocaba.camarasempapel.com.br/Arquivo/Documents/PLO/298210-202411220855191278660960U3%282015%29.pdf) (vereador Pr. Luis Santos, 2024) manda dar "prioridade para áreas urbanas de risco de alagamentos" (art. 5º) e lista as soluções: piso permeável, jardins de chuva, parques urbanos e bacias de detenção (art. 2º). Ele não diz quais são essas áreas. O CityShield mostra quais são e que solução estudar em cada uma. O PL foi apresentado; não encontramos registro de votação. Detalhes na [pergunta 14](docs/perguntas-da-banca.md#14-o-que-o-cityshield-tem-a-ver-com-o-pl-cidade-esponja).
+O projeto de lei da Cidade-Esponja (PL 280/2024) foi [arquivado a pedido do autor](https://sorocaba.camarasempapel.com.br/spl/processo.aspx?id=298210) em 10/12/2024. Mas a [Lei nº 13.617/2026](https://sorocaba.camarasempapel.com.br/Arquivo/Documents/2026/10/28/DOC/20261028093052369_a88f1256.pdf), em vigor desde 20/10/2026, criou a Política Municipal de Aproveitamento e Armazenamento de Águas Pluviais em Espaços Públicos. Ela prevê "estudos técnicos para identificação de áreas prioritárias" (art. 5º, II) e cita jardins de chuva, pavimentos permeáveis e bacias de amortecimento (art. 4º). O CityShield faz esse primeiro passo: mostra onde a água se acumula e que solução estudar em cada lugar. Detalhes na [pergunta 14](docs/perguntas-da-banca.md#14-o-que-o-cityshield-tem-a-ver-com-a-cidade-esponja-na-câmara).
 
 ## Como funciona
 
