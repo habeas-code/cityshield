@@ -143,3 +143,19 @@ A parte cara de um projeto assim é juntar e limpar os registros. É também o q
 A revisão do [Plano Diretor de Macrodrenagem](https://www.saaesorocaba.com.br/wp-content/uploads/2025/12/volume-vi-relatorio-sintese-3.pdf) (SAAE, 2025) pede justamente georreferenciar as ocorrências da Defesa Civil e integrá-las à drenagem. É o que o pipeline faz com a planilha deles.
 
 **Limite:** a plataforma não substitui o projeto de engenharia nem a visita de campo. E ainda não foi usada dentro da prefeitura: os registros vieram pela Lei de Acesso à Informação, e o teste com quem decide é o próximo passo.
+
+## 14. O que o CityShield tem a ver com o PL Cidade-Esponja?
+
+**O PL diz o que priorizar; o CityShield mostra onde.** O [projeto de lei](https://sorocaba.camarasempapel.com.br/Arquivo/Documents/PLO/298210-202411220855191278660960U3%282015%29.pdf) que "institui o conceito de Cidade-Esponja em Sorocaba" foi apresentado pelo vereador Pr. Luis Santos (texto de 19/11/2024, assinado no sistema da Câmara em 22/11/2024). Ele é um **projeto**: não encontramos registro de votação, e o número não aparece no PDF.
+
+| O PL diz | O que o CityShield já tem |
+|---|---|
+| Art. 5º: implantar aos poucos, "sendo prioridade para áreas urbanas de risco de alagamentos" | o mapa de risco pelo relevo, testado com os registros da Defesa Civil ([validação](validacao.md)) |
+| Art. 2º: pavimentos permeáveis, "jardins de chuva, áreas permeáveis, pavimentos drenantes e parques urbanos", bacias de detenção | as quatro soluções do piloto: piso permeável, jardim de chuva, telhado verde e parque inundável ([regras](recomendacoes.md)) |
+| Art. 3º, I: "reduzir o risco de enchentes e alagamentos em áreas críticas da cidade" | a fila "Por onde começar", com nota de prioridade e fonte em cada número |
+| Art. 6º: recursos para "a realização de estudos" | as áreas são **candidatas a estudo**, não obras: o CityShield ajuda a escolher qual estudar primeiro |
+| Art. 4º: parcerias com "entidades de pesquisa" | código e dados abertos, que a prefeitura pode usar e conferir |
+
+A justificativa do PL cita a chuva de 20/01/2024 e o Parque das Águas. É a área do nosso piloto, e o Parque das Águas do Abaeté é o 1º da fila.
+
+**Limite:** o PL não fala do CityShield nem obriga a usar nenhuma ferramenta. O que dizemos é só que o mapa responde à pergunta que o art. 5º deixa aberta: quais são as áreas de risco.
