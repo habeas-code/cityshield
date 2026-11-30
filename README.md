@@ -30,9 +30,9 @@ Projeto do time **Habeas Code** para o [Hack Brasil 2026](https://hackbrasil.com
 
 ## O problema
 
-Sorocaba (SP) alaga todo verão, e quase sempre nos mesmos lugares. Os relatórios da Defesa Civil de 2022 e 2023 registram **mais de 250 ocorrências de alagamento e inundação em 89 ruas**. A **Av. Dom Aguirre** aparece 23 vezes; a **Av. XV de Agosto** está em 10 dos 15 relatórios. Em 20/01/2024, a água arrastou um carro até a Av. Juvenal de Campos. E continua: em **2026**, a XV de Agosto foi interditada por alagamento em setembro e em outubro, e a Dom Aguirre em outubro.
+Sorocaba (SP) alaga todo verão, e quase sempre nos mesmos lugares. Os relatórios da Defesa Civil de 2022 e 2023 registram **mais de 250 ocorrências de alagamento e inundação em 89 ruas**. A **Av. Dom Aguirre** aparece 23 vezes; a **Av. XV de Agosto** está em 10 dos 15 relatórios. Em 20/01/2024, a água arrastou um carro na Av. Juvenal de Campos ([Metrópoles](https://www.metropoles.com/sao-paulo/mulher-fica-presa-em-carro-e-morre-afogada-durante-chuva-em-sorocaba)). E continua: em **2026**, a XV de Agosto foi interditada por alagamento em setembro e em outubro, e a Dom Aguirre em outubro ([lista de notícias](docs/dados/noticias.csv)).
 
-A cidade já discute soluções baseadas na natureza (a "cidade-esponja"): jardins de chuva, piso permeável, telhados verdes, parques que podem alagar. Há até um projeto de lei sobre isso na Câmara (2024). Mas falta responder uma pergunta prática: **em qual terreno vale a pena estudar qual solução primeiro?**
+A cidade já discute soluções baseadas na natureza (a "cidade-esponja"): jardins de chuva, piso permeável, telhados verdes, parques que podem alagar. Há até um projeto de lei sobre isso na Câmara, apresentado em 19/11/2024 ([D2](docs/decisoes.md#d2-recomendar-soluções-verdes-não-só-mostrar-risco)). Mas falta responder uma pergunta prática: **em qual terreno vale a pena estudar qual solução primeiro?**
 
 Sorocaba já tem mapa de suscetibilidade a inundação (IPT e Serviço Geológico do Brasil, 2015). Ele mostra **onde** é perigoso, mas não diz **o que fazer** em cada lugar. É essa lacuna que o CityShield ocupa.
 
@@ -46,7 +46,7 @@ Sorocaba já tem mapa de suscetibilidade a inundação (IPT e Serviço Geológic
 | 4 | **Recomenda uma solução** para cada área e dá uma **nota de prioridade** (risco × ocorrências × área). [Como funciona](docs/recomendacoes.md) | ✅ pronto no piloto |
 | 5 | **Estima quanta água** cada solução seguraria numa chuva escolhida, com a fonte de cada número. [Como funciona](docs/recomendacoes.md#quanta-água-cada-solução-segura-17) | ✅ pronto no piloto |
 
-**Piloto:** núcleo Norte (Parque das Águas, Jd. Maria do Carmo, Abaeté), raio de 800 m, onde se concentram 41 registros. O Centro vem depois.
+**Piloto:** núcleo Norte (Parque das Águas, Jd. Maria do Carmo, Abaeté), raio de 800 m, onde ficam 15 ruas com 48 registros da Defesa Civil de 2022–2023, 41 deles de alagamento ([`ruas.geojson`](docs/dados/ruas.geojson)). O Centro vem depois.
 
 > As áreas são **candidatas a estudo**, não obras aprovadas. O CityShield ajuda a escolher onde olhar primeiro.
 
@@ -59,7 +59,7 @@ Fizemos **a mesma conta** quatro vezes, com dados diferentes ([método e limita�
 | Teste | Dados | No risco **alto** | Vezes o acaso | Alto + médio | Carta oficial (qualquer classe) |
 |---|---|---|---|---|---|
 | **1. Registros da Defesa Civil, 2022–2023** | 223 registros em 75 ruas, cidade inteira | **74%** | **6,0×** | 88% | 45% |
-| **2. Notícias de 2024–2026**, só vias novas | 49 eventos em 34 vias que não estavam nos relatórios | 34% | 2,7× | 55% | 15% |
+| **2. Notícias de 2024–2026**, só vias novas | 49 registros em 34 vias que não estavam nos relatórios | 34% | 2,7× | 55% | 15% |
 | **3. Registros oficiais 2021–2026** (Bacia do Itanguá, via Lei de Acesso à Informação) | | | | | |
 | ↳ **depois de o mapa ficar pronto** (8–12/11/2026) | 102 chamados em 11 ruas | 47% | 3,8× | **89%** | 33% |
 | ↳ só vias novas | 106 registros em 35 vias | **72%** | **5,8×** | 82% | 18% |
@@ -90,7 +90,7 @@ Fizemos **a mesma conta** quatro vezes, com dados diferentes ([método e limita�
 
 As 35 áreas verdes (parques + jardins) somam 53,6 ha; é esse recorte que a plataforma mostra no resumo do Diagnóstico. Os três maiores parques junto ao rio (Porto das Águas, Parque das Águas do Abaeté e Parque Linear do Rio Sorocaba, ~44 ha) estão inteiros no risco alto.
 
-**Quanta água seguram:** numa chuva de 50 mm (como a de 16/10/2026), as soluções do piloto retêm cerca de **44%** da água que chega a elas, e os quatro parques têm, juntos, capacidade para guardar cerca de **131 mil m³**. São estimativas com valores publicados, cada um com a fonte, para comparar opções. **Não é uma simulação do caminho da água na cidade nem projeto de obra.**
+**Quanta água seguram:** numa chuva de 50 mm (perto da de 16/10/2026: 52 mm em 24 h, pela Defesa Civil, segundo a [Band](https://www.band.com.br/nacional/sp/chuva-interdicoes-sorocaba)), as soluções do piloto retêm cerca de **44%** da água que chega a elas, e os quatro parques têm, juntos, capacidade para guardar cerca de **131 mil m³**. São estimativas com valores publicados, cada um com a fonte, para comparar opções. **Não é uma simulação do caminho da água na cidade nem projeto de obra.**
 
 ## Para quem
 
