@@ -20,7 +20,7 @@ Os nomes em cada bloco são sugestão; troquem à vontade. O bloco 6 fica com o 
 
 ### 3. O que falta hoje (Enzo, 25 s)
 
-> "Sorocaba já tem mapa de suscetibilidade, do Serviço Geológico, de 2014. Ele mostra **onde** é perigoso, mas não diz **o que fazer** em cada terreno. E a cidade já discute a ideia de cidade-esponja. Falta responder: **qual solução, e em qual lugar primeiro?**"
+> "Sorocaba já tem mapa de suscetibilidade, do IPT e do Serviço Geológico, de 2015. Ele mostra **onde** é perigoso, mas não diz **o que fazer** em cada terreno. E a cidade já discute a ideia de cidade-esponja. Falta responder: **qual solução, e em qual lugar primeiro?**"
 
 ### 4. O que já funciona (Lucas, compartilhando a tela, 45 s)
 
@@ -44,8 +44,11 @@ Os nomes em cada bloco são sugestão; troquem à vontade. O bloco 6 fica com o 
 
 - O carro: **não falar idade nem número de vítimas** (os jornais divergem).
 - Registros são **por rua**, não endereço exato.
-- Interdições de 2026 (Band): XV de Agosto em **22/09** e **16/10**; Dom Aguirre em **16/10** (52 mm em 24 h). Falar "interditadas pela água", sem exagerar o tamanho.
+- Interdições de 2026 (Band): XV de Agosto em **22/09** e **16/10**; Dom Aguirre em **16/10** (52 mm em 24 h, Defesa Civil). Falar "interditadas pela água", sem exagerar o tamanho.
 - O projeto de lei foi **apresentado**, não aprovado.
+- Carta de suscetibilidade: IPT e Serviço Geológico do Brasil, **2015** (fonte em `docs/validacao.md`, seção "Comparação com a carta oficial").
+- Números do bloco 2: relatórios da Defesa Civil 2022–2023 (`docs/validacao.md` e `docs/dados/ruas.geojson`). Os do bloco 4: `docs/validacao.md` (primeiro teste).
+- Chuva de 16/10/2026: 52 mm das 7h de 15/10 às 7h de 16/10, medidos pela Defesa Civil ([Band](https://www.band.com.br/nacional/sp/chuva-interdicoes-sorocaba)); a notícia está em `docs/dados/noticias.csv`.
 - "74% no risco alto" é sobre **2022–2023** e sobre **onde houve registro**. Se alguém perguntar, a explicação está em `docs/validacao.md`.
 - Falar "vamos" para o que ainda não existe: recomendação de soluções e estimativa de volume.
 
