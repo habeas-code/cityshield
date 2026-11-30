@@ -30,7 +30,7 @@ Cada decisão nova entra no fim, com número, data e as alternativas que conside
 
 **Decisão:** começar pelo núcleo Norte (Parque das Águas, Jd. Maria do Carmo, Abaeté), num raio de 800 m. O Centro é a segunda etapa.
 
-**Por quê:** nos relatórios da Defesa Civil de 2022–2023, o núcleo Norte concentra **41 registros** no raio de 800 m, contra 27 no núcleo Centro. Também tem área livre para soluções (praças, estacionamentos, o próprio parque).
+**Por quê:** nos relatórios da Defesa Civil de 2022–2023, o núcleo Norte concentra **48 registros** (41 deles de alagamento) em 15 ruas no raio de 800 m ([`ruas.geojson`](dados/ruas.geojson)), contra 27 no núcleo Centro. Também tem área livre para soluções (praças, estacionamentos, o próprio parque).
 
 **Alternativas:** corredor Dom Aguirre/Centro (mais registros espalhados, menos área livre); Itapemirim.
 
