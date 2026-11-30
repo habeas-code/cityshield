@@ -22,7 +22,7 @@ Cada decisão nova entra no fim, com número, data e as alternativas que conside
 
 **Decisão:** a função principal é indicar **onde** e **qual** solução baseada na natureza estudar (jardim de chuva, piso permeável, parque inundável, telhado verde).
 
-**Por quê:** Sorocaba já tem mapa de risco (carta de suscetibilidade do IPT e do Serviço Geológico do Brasil, 2015). Mostrar risco de novo não acrescenta. O que falta é sair do "aqui alaga" para o "aqui dá para fazer isso". Também conversa com o PL Cidade-Esponja apresentado na Câmara em 19/11/2024.
+**Por quê:** Sorocaba já tem mapa de risco (carta de suscetibilidade do IPT e do Serviço Geológico do Brasil, 2015). Mostrar risco de novo não acrescenta. O que falta é sair do "aqui alaga" para o "aqui dá para fazer isso". Também conversa com o PL Cidade-Esponja apresentado na Câmara em 19/11/2024 (arquivado a pedido do autor em 10/12/2024; hoje vale a Lei 13.617/2026, ver [pergunta 14](perguntas-da-banca.md#14-o-que-o-cityshield-tem-a-ver-com-a-cidade-esponja-na-câmara)).
 
 ## D3. Área piloto: núcleo Norte, raio de 800 m
 
@@ -127,7 +127,7 @@ Cada decisão nova entra no fim, com número, data e as alternativas que conside
 |---|---|---|
 | **Usa (principal)** | Defesa Civil de Sorocaba | apontar onde agir antes da próxima chuva, com base nos próprios registros |
 | | Prefeitura: secretarias de Meio Ambiente e de Obras/Planejamento | priorizar onde estudar cada solução verde, com pouco orçamento |
-| | Câmara de Vereadores | mostrar por onde começar se o PL Cidade-Esponja (2024) avançar |
+| | Câmara de Vereadores | mostrar as áreas prioritárias que a Lei 13.617/2026 prevê estudar (o PL Cidade-Esponja de 2024 foi arquivado) |
 | **Se beneficia** | Moradores das ruas que alagam (Parque das Águas, Dom Aguirre, XV de Agosto...) e associações de bairro | entender o risco da sua rua e cobrar ação com dado na mão |
 | **Também pode usar** | Universidades, ONGs ambientais, imprensa local | pesquisa, fiscalização, reportagem |
 
