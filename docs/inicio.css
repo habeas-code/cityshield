@@ -190,3 +190,5 @@ footer a{color:var(--texto-2)}
   #mapa-piloto{height:380px}
   section{padding-top:80px}
 }
+/* separadores só para leitores de tela e robôs: a lista de ruas não fica grudada */
+.sep{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
