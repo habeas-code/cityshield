@@ -173,10 +173,10 @@ De Sorocaba/SP.
 
 | Pessoa | Frente |
 |---|---|
-| Lucas | Mapas e dados, Site · líder do time |
-| Enzo | Produto e apresentação · dados, fontes e Defesa Civil |
-| Nicollas | Produto e apresentação · textos e vídeo |
-| Rafael | Backend (API e banco) · advogado, consultoria jurídica |
+| Lucas Amado | Back-end, pipeline de dados e matemática do risco · líder do time · ADS, UniFacens |
+| Enzo Lava | Dados, fontes e front · ADS, UniFacens |
+| Nicollas Scarpelli | Textos, vídeos e front · ADS, UniFacens |
+| Rafael Siveris Augusto | Banco, mapa e dados da Defesa Civil (LAI) · estudante de Direito, PUC-SP |
 
 Como trabalhamos: [CONTRIBUTING.md](CONTRIBUTING.md) (padrão de commits, revisão cruzada, reuniões) e [quadro de tarefas](https://github.com/orgs/habeas-code/projects/1).
 

@@ -2,7 +2,7 @@
 
 Vídeo de **até 3 minutos**, com **os 4 aparecendo**, para o rascunho inicial do Hack Brasil (libera os créditos). Não é o vídeo final: aqui apresentamos o time, o problema, o que já funciona e o plano.
 
-Os nomes em cada bloco são sugestão; troquem à vontade. O bloco 6 fica com o Rafael porque, como advogado, ele responde melhor sobre o projeto de lei e o papel da prefeitura.
+Os nomes em cada bloco são sugestão; troquem à vontade. O bloco 6 fica com o Rafael porque, como estudante de Direito, ele responde melhor sobre o projeto de lei e o papel da prefeitura.
 
 ---
 
