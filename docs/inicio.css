@@ -192,3 +192,12 @@ footer a{color:var(--texto-2)}
 }
 /* separadores só para leitores de tela e robôs: a lista de ruas não fica grudada */
 .sep{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* para quem é, logo abaixo do texto do topo */
+.para-quem{margin:-12px 0 0;font-size:16px;font-weight:600;color:var(--verde-escuro);max-width:44ch}
+/* revisão externa: os dois professores */
+.revisao{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.revisor{margin:0;background:var(--branco);border:1px solid var(--linha);border-radius:12px;padding:24px}
+.revisor blockquote,.revisor .papel{margin:0 0 14px;font:700 21px/1.3 var(--fonte);color:var(--texto)}
+.revisor figcaption{font-size:15px;color:var(--texto-2)}
+.revisor figcaption b{display:block;color:var(--texto);font-weight:700;margin-bottom:2px}
+@media (max-width:760px){.revisao{grid-template-columns:1fr}}
