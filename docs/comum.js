@@ -29,6 +29,28 @@ window.CityShield = (function () {
     return div;
   }
 
+  // Textos do MapLibre em português (o padrão vem em inglês)
+  var TEXTOS_MAPA = {
+    'AttributionControl.MapFeedback': 'Sugerir correção no mapa',
+    'AttributionControl.ToggleAttribution': 'Mostrar ou esconder os créditos',
+    'CooperativeGesturesHandler.MacHelpText': 'Use ⌘ + rolagem para dar zoom no mapa',
+    'CooperativeGesturesHandler.MobileHelpText': 'Use dois dedos para mover o mapa',
+    'CooperativeGesturesHandler.WindowsHelpText': 'Use Ctrl + rolagem para dar zoom no mapa',
+    'FullscreenControl.Enter': 'Tela cheia',
+    'FullscreenControl.Exit': 'Sair da tela cheia',
+    'GeolocateControl.FindMyLocation': 'Mostrar minha localização',
+    'GeolocateControl.LocationNotAvailable': 'Localização indisponível',
+    'LogoControl.Title': 'Logo do MapLibre',
+    'Map.Title': 'Mapa',
+    'Marker.Title': 'Marcador no mapa',
+    'NavigationControl.ResetBearing': 'Voltar o norte para cima',
+    'NavigationControl.ZoomIn': 'Aproximar',
+    'NavigationControl.ZoomOut': 'Afastar',
+    'Popup.Close': 'Fechar',
+    'TerrainControl.Disable': 'Desligar relevo 3D',
+    'TerrainControl.Enable': 'Ligar relevo 3D'
+  };
+
   function criarMapa(id, opts) {
     opts = opts || {};
     var el = document.getElementById(id);
@@ -47,7 +69,8 @@ window.CityShield = (function () {
       // Ninguém se perde afastando o zoom até o mundo inteiro.
       maxBounds: opts.interativo ? [[-47.82, -23.84], [-47.05, -23.10]] : undefined,
       minZoom: opts.interativo ? 9 : 0,
-      attributionControl: { compact: true }
+      attributionControl: { compact: true },
+      locale: TEXTOS_MAPA
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), opts.posControles || 'top-right');
 

@@ -1,0 +1,5 @@
+# CityShield: site público, pode rastrear tudo, inclusive robôs de IA.
+User-agent: *
+Allow: /
+
+Sitemap: https://habeas-code.github.io/cityshield/sitemap.xml

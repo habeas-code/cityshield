@@ -1,0 +1,31 @@
+# CityShield
+
+> Mapa de risco de alagamento rua por rua em Sorocaba (SP), calculado pelo relevo (HAND, modelo de terreno ANADEM de 30 m) e conferido com os chamados oficiais da Defesa Civil. Mostra onde a água se repete e um ranking de onde aplicar soluções baseadas na natureza. Código aberto (MIT), feito pelo time Habeas Code para o Hack Brasil 2026.
+
+## Números principais
+
+- 1.261 chamados de alagamento da Defesa Civil de Sorocaba de 2024 a 2026, obtidos pela Lei de Acesso à Informação (Fala.BR nº 03959.2026.000348-13).
+- 75% desses chamados caíram nas ruas de risco alto, que são 12% das ruas da cidade (cerca de 6 vezes o acaso).
+- 89% dos chamados de 8 a 12 de novembro de 2026, depois de o mapa ficar pronto, caíram no risco alto ou médio.
+- 48 áreas ranqueadas para jardins de chuva, piso permeável, telhados verdes e parques inundáveis.
+
+## Páginas
+
+- [Página inicial](https://habeas-code.github.io/cityshield/): o problema, os dados, a validação e as soluções.
+- [Plataforma (mapa)](https://habeas-code.github.io/cityshield/mapa.html): mapa interativo com risco, chamados e recomendações.
+
+## Dados abertos
+
+- [Chamados da cidade, 2024–2026 (CSV)](https://habeas-code.github.io/cityshield/dados/lai_defesa_civil_cidade.csv)
+- [Resultado da validação (JSON)](https://habeas-code.github.io/cityshield/dados/validacao.json)
+- [Recomendações por área (GeoJSON)](https://habeas-code.github.io/cityshield/dados/recomendacoes.geojson)
+
+## Código e método
+
+- [Repositório](https://github.com/habeas-code/cityshield)
+- [Como validamos](https://github.com/habeas-code/cityshield/blob/main/docs/validacao.md)
+- [Como escolhemos as soluções](https://github.com/habeas-code/cityshield/blob/main/docs/recomendacoes.md)
+
+## Limites
+
+O mapa mostra a coincidência entre o relevo e onde já alagou, não a previsão da próxima enchente. Não publica endereços.

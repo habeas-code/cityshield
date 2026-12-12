@@ -4,7 +4,81 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CityShield · Onde Sorocaba alaga, e onde dá pra segurar a água</title>
-<meta name="description" content="Em 2022 e 2023 a Defesa Civil de Sorocaba anotou 253 alagamentos e inundações. O CityShield mostra onde eles se repetem e onde soluções verdes podem segurar parte dessa água.">
+<meta name="description" content="A Defesa Civil de Sorocaba registrou 1.261 chamados de alagamento de 2024 a 2026; 75% caíram nas ruas que o CityShield marca como risco alto. Veja onde a água se repete e onde soluções verdes podem segurá-la.">
+<link rel="canonical" href="https://habeas-code.github.io/cityshield/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="CityShield">
+<meta property="og:title" content="CityShield · Onde Sorocaba alaga, e onde dá pra segurar a água">
+<meta property="og:description" content="A Defesa Civil de Sorocaba registrou 1.261 chamados de alagamento de 2024 a 2026; 75% caíram nas ruas que o CityShield marca como risco alto. Veja onde a água se repete e onde soluções verdes podem segurá-la.">
+<meta property="og:url" content="https://habeas-code.github.io/cityshield/">
+<meta property="og:image" content="https://habeas-code.github.io/cityshield/img/parque-alagavel.jpg">
+<meta property="og:image:alt" content="Parque alagável: área verde que alaga de propósito para proteger as ruas">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CityShield · Onde Sorocaba alaga, e onde dá pra segurar a água">
+<meta name="twitter:description" content="A Defesa Civil de Sorocaba registrou 1.261 chamados de alagamento de 2024 a 2026; 75% caíram nas ruas que o CityShield marca como risco alto. Veja onde a água se repete e onde soluções verdes podem segurá-la.">
+<meta name="twitter:image" content="https://habeas-code.github.io/cityshield/img/parque-alagavel.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://habeas-code.github.io/cityshield/#site",
+      "url": "https://habeas-code.github.io/cityshield/",
+      "name": "CityShield",
+      "inLanguage": "pt-BR",
+      "description": "A Defesa Civil de Sorocaba registrou 1.261 chamados de alagamento de 2024 a 2026; 75% caíram nas ruas que o CityShield marca como risco alto. Veja onde a água se repete e onde soluções verdes podem segurá-la.",
+      "publisher": {"@id": "https://habeas-code.github.io/cityshield/#time"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://habeas-code.github.io/cityshield/#time",
+      "name": "Habeas Code",
+      "url": "https://github.com/habeas-code",
+      "member": [
+        {"@type": "Person", "name": "Lucas"},
+        {"@type": "Person", "name": "Enzo"},
+        {"@type": "Person", "name": "Rafael"},
+        {"@type": "Person", "name": "Nicollas"}
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://habeas-code.github.io/cityshield/#app",
+      "name": "CityShield",
+      "url": "https://habeas-code.github.io/cityshield/mapa.html",
+      "applicationCategory": "Mapa de risco de alagamento",
+      "operatingSystem": "Web",
+      "isAccessibleForFree": true,
+      "license": "https://opensource.org/licenses/MIT",
+      "codeRepository": "https://github.com/habeas-code/cityshield",
+      "inLanguage": "pt-BR",
+      "description": "Mapa de risco de alagamento rua por rua em Sorocaba (SP), calculado pelo relevo (HAND) e conferido com os chamados da Defesa Civil, com um ranking de onde aplicar soluções baseadas na natureza.",
+      "spatialCoverage": {"@type": "Place", "name": "Sorocaba, SP, Brasil"},
+      "author": {"@id": "https://habeas-code.github.io/cityshield/#time"}
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://habeas-code.github.io/cityshield/#chamados",
+      "name": "Chamados de alagamento e inundação da Defesa Civil de Sorocaba, 2021 a 2026, agregados por rua, bairro e data",
+      "description": "Registros oficiais da cidade inteira obtidos pela Lei de Acesso à Informação. Nos 1.261 chamados de 2024 a 2026, 75% caíram nas ruas de risco alto pelo relevo, que são 12% das ruas da cidade. Sem endereços de pessoas.",
+      "url": "https://habeas-code.github.io/cityshield/#validacao",
+      "inLanguage": "pt-BR",
+      "temporalCoverage": "2021/2026",
+      "spatialCoverage": {"@type": "Place", "name": "Sorocaba, SP, Brasil"},
+      "isBasedOn": "Defesa Civil de Sorocaba, recurso ao pedido Fala.BR nº 03959.2026.000348-13 (17/11/2026)",
+      "usageInfo": "https://github.com/habeas-code/cityshield#dados-fontes-e-privacidade",
+      "creator": {"@id": "https://habeas-code.github.io/cityshield/#time"},
+      "distribution": [
+        {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://habeas-code.github.io/cityshield/dados/lai_defesa_civil_cidade.csv"},
+        {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://habeas-code.github.io/cityshield/dados/lai_defesa_civil_cidade.json"}
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -32,6 +106,7 @@
   </div>
 </nav>
 
+<main id="conteudo">
 <header class="hero" id="topo">
   <div class="hero-txt">
     <span class="pilula"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Sorocaba · SP</span>
@@ -201,6 +276,8 @@
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="largura">
     <p>Código aberto sob licença MIT · <a href="https://github.com/habeas-code/cityshield">github.com/habeas-code/cityshield</a></p>
@@ -221,7 +298,7 @@
   top.forEach(function (r) {
     var li = document.createElement('li');
     li.title = r[0] + ': ' + r[1] + ' registros, em ' + r[2] + ' de 15 relatórios';
-    li.innerHTML = '<span class="nm"></span><span class="vl n"></span><span class="tr"><i></i></span><span class="det"></span>';
+    li.innerHTML = '<span class="nm"></span><span class="sep">: </span><span class="vl n"></span><span class="sep">, </span><span class="tr"><i></i></span><span class="det"></span><span class="sep">.</span>';
     li.querySelector('.nm').textContent = r[0];
     li.querySelector('.vl').textContent = r[1] + ' registros';
     li.querySelector('.det').textContent = 'aparece em ' + r[2] + (r[2] === 1 ? ' relatório' : ' de 15 relatórios');
